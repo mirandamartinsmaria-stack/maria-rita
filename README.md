@@ -1,0 +1,2 @@
+# maria-rita
+header { background-color: #183C63; color: #FFFFFF; text-align: center; max-width: 800px; margin: 0 auto; padding: 16px; }
